@@ -1,2 +1,2 @@
-# -AI-Crop-Recommendation
+# AI-Crop-Recommendation
 Machine learning project for crop recommendation 
